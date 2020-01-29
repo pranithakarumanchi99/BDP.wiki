@@ -1,12 +1,19 @@
 # Welcome To ICP 1
 
-Downloaded the cloudera operating system  from the link. 
+Downloaded the cloudera operating system  from the link.
+ 
 Downloaded the oracle virtual box
+
 Extracted the cloudera files to a directory
+
 Installed Oracle  VM2.
+
 Created a Virtual Machines.
+
 Go to file and selected  import Appliance to select the VM image from your hard drive.
+
 Create a file named  as localfile and then  followed these commands
+
 1)creating directory in hdfs cloudera
 
 $ hadoop fs -mkdir /user/cloudera/pranitha1
@@ -22,6 +29,7 @@ $ hadoop fs -appendToFile /home/cloudera/Downloads/shakespeare.txt /user/clouder
 4) Five 5 lines and Last five lines of merged file and saving output in new file 
 
 $ hdfs dfs -cat /user/cloudera/pranitha1/word_list.txt | head -n 5 > Firs5.txt
+
 $ hdfs dfs -cat /user/cloudera/pranitha1/word_list.txt | tail -5 > Last5.txt
 
 5) Merging First and Last five lines files into one 
