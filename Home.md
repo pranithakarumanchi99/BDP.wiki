@@ -40,3 +40,5 @@ $ hdfs dfs -cat Last5.txt First5.txt > merged.txt
   
 $ hadoop fs -appendToFile merged.txt /user/cloudera/pranitha1/Thirdfile.txt
 
+YOUTUBE LINK : https://www.youtube.com/channel/UCn7LG7Q0nqexaQ1yUaBmZiA?view_as=subscriber
+
