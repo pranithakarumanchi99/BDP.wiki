@@ -42,34 +42,35 @@ $ hadoop fs -appendToFile merged.txt /user/cloudera/pranitha1/Thirdfile.txt
 
 YOUTUBE LINK : https://www.youtube.com/channel/UCn7LG7Q0nqexaQ1yUaBmZiA?view_as=subscriber
 
+1)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/1.JPG)
 
 
-
+2)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/2.JPG)
+ 
 
 
-
-
+3)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/3.JPG)
 
 
 
-
+4)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/4.JPG)
 
 
 
-
+5)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/5.JPG)
 
 
 
-
+6)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/6.JPG)
 
 
 
-
+7)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp1/documentation/7.JPG)
 
