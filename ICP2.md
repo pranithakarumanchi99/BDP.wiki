@@ -28,5 +28,8 @@ Then imported the required packages.
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp2/documentation/25.JPG)
 
 
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp2/documentation/prime.JPG)
+
+
 
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp2/documentation/26.JPG)
