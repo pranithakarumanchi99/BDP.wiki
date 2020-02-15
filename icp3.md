@@ -5,6 +5,7 @@ Algorithm has been applied to emit (i,k) from mapper as keys and values contains
 We're writing a MapReduce java program for implementing matrix multiplication for 2 by 2 matrix. 
 We're using a text file as the input of M, N matrices and using hashmaps for creating the key-value pairs. 
 Java programs by the name MatrixMultiplex.java
+Basic Commands
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp3/documentation/3-1.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp3/documentation/3-2.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp3/documentation/3-3.JPG)
