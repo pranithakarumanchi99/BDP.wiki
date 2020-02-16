@@ -45,3 +45,7 @@ This is my reducer logic program.
 This is my Main function program code.
 
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp3/documentation/3-8.JPG)
+
+Github Link : https://github.com/pranithakarumanchi99/BDP/tree/master/icp3
+
+youtube link : https://www.youtube.com/watch?v=kvNb90fdkl4&t=3s
