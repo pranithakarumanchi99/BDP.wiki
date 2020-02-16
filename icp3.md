@@ -1,4 +1,4 @@
-# ICP 3
+# Matrix Multiplication.
 
 we are doing  multiply matrices of any dimension. 
 Algorithm has been applied to emit (i,k) from mapper as keys and values contains matrix name index j and value of given matrix at specific index based on i,j and k.
