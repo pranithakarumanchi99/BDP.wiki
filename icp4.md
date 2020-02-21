@@ -36,7 +36,7 @@ Load date in olympic
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-13.JPG)
 2.4) the number of gold medals each country won.
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-14.JPG)
-3.1) create movies,users,ratings table and load data into it.
+2.5) countries year wise medals in shooting.
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-15.JPG)
 
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-16.JPG)
