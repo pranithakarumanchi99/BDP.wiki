@@ -38,10 +38,10 @@ Load date in olympic
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-14.JPG)
 2.5) countries year wise medals in shooting.
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-15.JPG)
-
+3.1) create movies,users,ratings table and load data into it.
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-16.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-17.JPG)
-3.2) List all movies with genre of movie is “Action” and “Drama”
+
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-18.JPG)
 3.3) List movie ids of all movies with rating equal to 5.
 
