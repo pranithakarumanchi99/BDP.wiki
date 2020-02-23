@@ -23,19 +23,19 @@ Load date in olympic
 # **1.2 ) Top 10 petrol selling distributors , displaying distributer id and volume **
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-7.JPG)
 # **1.3) 10 least petrol selling distributor names.**
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-8.JPG)
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/1.30..JPG)
 # **1.4) List all distributors (vol_IN-vol_OUT),if (vol_IN-vol_OUT)>500 -illegal, else if(vol_IN-vol_OUT)<500 -legal.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-9.JPG)
 
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-10.JPG)
 # **2.1) list the total number of medals won by each country in swimming.**
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-11.JPG)
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/2.10..JPG)
 # **2.2) the number of medals India won year wise.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-12.JPG)
 # **2.3) total number of medals each country won and displaying the name along with total medals.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-13.JPG)
 # **2.4) the number of gold medals each country won.**
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-14.JPG)
+https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/2.40..JPG
 # **2.5) countries year wise medals in shooting.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp4/documentation/4-15.JPG)
 # **3.1) create movies,users,ratings table and load data into it.**
