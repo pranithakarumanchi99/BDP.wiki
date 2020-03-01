@@ -23,8 +23,9 @@
 # **Sqoop export from hdfs to mysql table :**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-14.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-15.JPG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-16.JPG)
 # **creating and displaying table data using hql in hive**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-16.JPG)
+
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-17.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-18.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-19.JPG)
