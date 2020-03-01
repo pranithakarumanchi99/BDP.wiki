@@ -38,7 +38,10 @@ Table from hive exported into sql table(fromhive):
 # **stocks table created and loaded data**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-20.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-21.JPG)
+# **statistics:In hive there are some special queries that can be performed on data (analyze table compute statistics is one.This query gives different information like**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-22.JPG)
+# **wordcount from shakespeares file**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-23.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-24.JPG)
+# **pattern matching(matches all characters after H and displays it)**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-25.JPG)
