@@ -11,7 +11,7 @@
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-6.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-7.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-8.JPG)
-# **Importing all the tables in retail_db to hdfs**
+# **creating table person and Importing table person to target Directory Queryresult.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-9.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-10.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-11.JPG)
