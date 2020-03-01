@@ -1,10 +1,10 @@
-Start the MySQL service and enter MySQL shell.
+# **Start the MySQL service and enter MySQL shell.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-1.JPG)
-listing databases,creating database and using database.
+# **listing databases,creating database and using database.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-2.JPG)
-Creating table acad1(that has to be imported) in mysql and displaying data in it.
+# **Creating table acad1(that has to be imported) in mysql and displaying data in it.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-3.JPG)
-Sqoop-import(Importing table acad1 to hdfs using sqoop)
+# **Sqoop-import(Importing table acad1 to hdfs using sqoop)**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-4.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-5.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-6.JPG)
