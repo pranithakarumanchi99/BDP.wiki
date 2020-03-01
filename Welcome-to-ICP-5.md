@@ -7,9 +7,11 @@
 # **Sqoop-import(Importing table acad1 to hdfs using sqoop)**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-4.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-5.JPG)
+# **Listing tables and displayig output of table imported acad1 in hdfs.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-6.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-7.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-8.JPG)
+# **Importing all the tables in retail_db to hdfs**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-9.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-10.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-11.JPG)
