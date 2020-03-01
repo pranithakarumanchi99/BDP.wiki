@@ -29,10 +29,13 @@
 # **HIVE TO SQL**
 # **creating Table in hive that has to be exported to sql:**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-17.JPG)
-# **Empty target table in sql**
+# **sqoop command to export from hive to sql:**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-18.JPG)
-
+Table from hive exported into sql table(fromhive):
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-19.JPG)
+# **PART3**
+# **Creating tables and queries for 1)Statistics 2)WordCount 3)Identifying pattern**
+# **stocks table created and loaded data**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-20.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-21.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-22.JPG)
