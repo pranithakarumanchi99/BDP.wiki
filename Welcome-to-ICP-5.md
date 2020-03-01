@@ -15,11 +15,12 @@
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-9.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-10.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-11.JPG)
-# **Importing all the tables in retail_db to hdfs**
+
 
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-12.JPG)
-# **Sqoop export from hdfs to mysql table :**
+# **Importing all the tables in retail_db to hdfs**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-13.JPG)
+# **Sqoop export from hdfs to mysql table :**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-14.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-15.JPG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp5/5-16.JPG)
