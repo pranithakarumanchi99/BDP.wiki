@@ -7,6 +7,33 @@ Insatance generation ,creation,collection creation,schema editing for films and 
 solrctl instancedir --generate /tmp/films solrctl instancedir --create films /tmp/films solrctl collection --create films
 gedit /tmp/films/conf/schema.xml
 commands:
-# **2**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films%20commands.PNG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books%20commands.PNG)
+# **schema without editing:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films%20schema.PNG)
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books.schema.PNG)
+# **schema edited:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films%20edited%20schema.PNG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books%20edited%20schema.PNG)
+# **films and books document loaded:**
+# **10 Queries:**
+# **films single term query;**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-1-single_term_query.PNG)
+# **films multi term query:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-2-multiterm-query.PNG)
+# **films wildcard:**
+**![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-3-wildcardquery.PNG)**
+# **films exact match query;**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-4-exact-match.PNG)
+# **films fuzzy search query:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-5-fuzzy.PNG)
+# **books exact match query:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-1-exactmatch.PNG)
+# **books multi term query:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-2-multiterm%20query.PNG)
+# **books range query:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-3-range%20query.PNG)
+# **books sorting;**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-4-sorting.PNG)
+# **books proximity search:**
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-5-proximity-search.PNG)
