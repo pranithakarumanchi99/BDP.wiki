@@ -8,18 +8,3 @@ solrctl instancedir --generate /tmp/films solrctl instancedir --create films /tm
 gedit /tmp/films/conf/schema.xml
 commands:
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books%20commands.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books%20edited%20schema.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-1-exactmatch.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-2-multiterm%20query.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-3-range%20query.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-4-sorting.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books-5-proximity-search.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books.schema.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films%20commands.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films%20edited%20schema.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films%20schema.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-1-single_term_query.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-2-multiterm-query.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-3-wildcardquery.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-4-exact-match.PNG)
-![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/films-5-fuzzy.PNG)
