@@ -7,4 +7,6 @@ Insatance generation ,creation,collection creation,schema editing for films and 
 solrctl instancedir --generate /tmp/films solrctl instancedir --create films /tmp/films solrctl collection --create films
 gedit /tmp/films/conf/schema.xml
 commands:
+# **2**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books%20commands.PNG)
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp6/documentation/books%20edited%20schema.PNG)
