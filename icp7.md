@@ -46,4 +46,4 @@ CREATE TABLE employeesnormal (employee_id int,department text,last_name text,yea
 # **5-Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp7/documentation/BONUSQUERY-5.PNG)
 # **last name Starting with j,s,g and count.**
-https://github.com/pranithakarumanchi99/BDP/blob/master/icp7/documentation/bonus-part-2.PNG
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/icp7/documentation/bonus-part-2.PNG)
