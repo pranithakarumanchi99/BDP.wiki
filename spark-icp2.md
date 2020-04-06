@@ -11,6 +11,8 @@ Splitting of the array is done based on the middle value of the array, and then 
 The merge() method is used to combine all the split up arrays.
 Here, a single array is considered as an input. This input array is then parallelized, followed by the defined functions.
 Initially, a midpoint is found by dividing the first and last index numbers by 2. The mergesort() function is called for each of the sub-array obtained. Then the split arrays are created and sorted. The element which is the least than the other element will be inserted into the merged array using the merge() function.
+Dependencies
+![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp2/documentation/build.PNG)
 # **Program-Merge-sort:**
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp2/documentation/1-1.PNG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp2/documentation/1-2.PNG)
