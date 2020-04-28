@@ -1,6 +1,4 @@
-spark ICP 4: Apache Spark Streaming
-System.out.println("Ahamed-Raziuddin") edited this page 15 hours ago · 1 revision
-Apache Spark Stream
+spark ICP 4:
 Spark Streaming is an extension of the core Spark API that enables scalable, high-throughput, fault-tolerant stream processing of live data streams. Data can be ingested from many sources like Kafka, Flume, Kinesis, or TCP sockets, and can be processed using complex algorithms expressed with high-level functions like map, reduce, join and window. Finally, processed data can be pushed out to filesystems, databases, and live dashboards. In fact, you can apply Spark’s machine learning and graph processing algorithms on data streams. The abstraction in Spark Streaming is called DStreams or discretized streams. A DStream is a sequence of data that arrives over time. Internally, each DStream is represented as a sequence of RDDs arriving at each time step. DStreams can be created from various input sources, such as Flume, Kafka, or HDFS.
 
 Installations:
