@@ -20,7 +20,9 @@ In GraphFrames, vertices and edges are represented as DataFrames, allowing us to
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp5/documentation/out4.PNG)
 5 Output DataFrame:
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp5/documentation/out5.PNG)
+
 6.Create vertices:
+
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp5/documentation/out6.PNG)
 ![](https://github.com/pranithakarumanchi99/BDP/blob/master/m-2icp5/documentation/out6.1.PNG)
 7:Show some vertices
